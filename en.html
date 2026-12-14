@@ -248,6 +248,14 @@ html{scroll-padding-top:90px}
 <meta name="twitter:title" content="Philanthropy Partners | Strategic Philanthropy Advisory">
 <meta name="twitter:description" content="Philanthropy Partners provides strategic philanthropy, governance, programme design and social impact advisory to foundations, companies, families and individual philanthropists.">
 <meta name="twitter:image" content="https://philanthropy.partners/assets/social-preview.png">
+<style>
+.contact-actions{display:flex;flex-direction:column;align-items:stretch;gap:12px;justify-self:end;width:max-content;max-width:100%}
+.contact-actions .action{justify-content:center;white-space:normal;text-align:center}
+.contact-actions .contact-linkedin{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.85)}
+.contact-actions .contact-linkedin:hover{background:rgba(255,255,255,.12);color:#fff}
+.contact-actions .action:focus-visible{outline-color:#fff}
+@media(max-width:780px){.contact-actions{justify-self:start}}
+</style>
 </head>
 <body>
 <header class="site-header" id="ust">
@@ -426,9 +434,9 @@ html{scroll-padding-top:90px}
 <div class="manifesto"><div><span class="eyebrow">From the founder’s manifesto</span><h3>Trust.</h3></div><blockquote>“Throughout my career, I have worked with people who wanted to leave a better future behind. I learned that good intentions alone are not enough. Lasting impact is built through sound strategy, the right partnerships and, above all, trust. That belief led me to create Philanthropy Partners.”</blockquote><a class="action" data-open-tanisalim="true" href="#tanisalim-page">Let’s connect <span aria-hidden="true">›</span></a></div>
 </div></section>
 <section class="insight" id="icgoruler"><div class="container"><div class="section-head"><div><span class="eyebrow">Let’s think together</span><h2>A different perspective on philanthropy.</h2></div><p>Better questions are the beginning of better decisions. Three questions every organization should ask:</p></div><div class="insight-grid"><article class="insight-card"><span></span><h3>We gave. What changed?</h3><p>Beyond activities, what changed in people’s lives?</p></article><article class="insight-card"><span></span><h3>Is the gap in our resources or our strategy?</h3><p>What if we focused our resources around the right priorities?</p></article><article class="insight-card"><span></span><h3>Who can we partner with for greater impact?</h3><p>Could collaboration help us achieve more than going it alone?</p></article></div></div></section><div aria-label="Sunlight through trees over the sea" class="scenic-stripe stripe-end" role="img"><div class="container"><p>Turning good intentions into lasting impact.</p></div></div>
-<section class="contact" id="iletisim"><div class="container contact-grid"><div><span class="eyebrow" style="color:#FFB49D">Let’s get started</span><h2>Turning good intentions into lasting impact.</h2><p>If you have a question, an idea or a new philanthropic journey in mind, let’s explore it together.</p><p class="contact-email"><a href="mailto:nevgul@ppartners.com.tr">nevgul@ppartners.com.tr</a></p></div><a class="action" href="mailto:nevgul@ppartners.com.tr">Get in Touch <span aria-hidden="true">↗</span></a></div></section>
+<section class="contact" id="iletisim"><div class="container contact-grid"><div><span class="eyebrow" style="color:#FFB49D">Let’s get started</span><h2>Turning good intentions into lasting impact.</h2><p>If you have a question, an idea or a new philanthropic journey in mind, let’s explore it together.</p><p class="contact-email"><a href="mailto:nevgul@ppartners.com.tr">nevgul@ppartners.com.tr</a></p></div><div class="contact-actions"><a class="action" href="mailto:nevgul@ppartners.com.tr">Send an Email <span aria-hidden="true">↗</span></a><a class="action contact-linkedin" href="https://www.linkedin.com/in/nevgulsafkan/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a></div></div></section>
 </main>
-<footer class="footer"><div class="container"><img class="pp-logo" src="assets/pp-logo-blue.png" alt="Philanthropy Partners" width="893" height="241"/><span>© 2026 Philanthropy Partners</span><span>Strategic thinking. Human connection. Measurable impact.</span></div></footer><p class="draft-note">Pre-launch draft. Illustrative partner profiles and contact details must be verified before publication.</p>
+<footer class="footer"><div class="container"><img class="pp-logo" src="assets/pp-logo-blue.png" alt="Philanthropy Partners" width="893" height="241"/><span>© 2026 Philanthropy Partners</span><span>Strategic thinking. Human connection. Measurable impact.</span></div></footer>
 <script>
 const toggle=document.querySelector('.mobile-toggle');const mnav=document.getElementById('mobile-nav');toggle.addEventListener('click',()=>{const open=!mnav.classList.contains('open');mnav.classList.toggle('open',open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Menüyü kapat':'Menüyü aç');toggle.textContent=open?'×':'☰'});mnav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mnav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'}));
 

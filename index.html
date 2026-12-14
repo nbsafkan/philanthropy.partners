@@ -248,6 +248,14 @@ html{scroll-padding-top:90px}
 <meta name="twitter:title" content="Philanthropy Partners | Stratejik Filantropi Danışmanlığı">
 <meta name="twitter:description" content="Philanthropy Partners, vakıflara, şirketlere, ailelere ve bireysel hayırseverlere stratejik filantropi, yönetişim, program tasarımı ve sosyal etki danışmanlığı sunar.">
 <meta name="twitter:image" content="https://philanthropy.partners/assets/social-preview.png">
+<style>
+.contact-actions{display:flex;flex-direction:column;align-items:stretch;gap:12px;justify-self:end;width:max-content;max-width:100%}
+.contact-actions .action{justify-content:center;white-space:normal;text-align:center}
+.contact-actions .contact-linkedin{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.85)}
+.contact-actions .contact-linkedin:hover{background:rgba(255,255,255,.12);color:#fff}
+.contact-actions .action:focus-visible{outline-color:#fff}
+@media(max-width:780px){.contact-actions{justify-self:start}}
+</style>
 </head>
 <body>
 <header class="site-header" id="ust">
@@ -426,9 +434,9 @@ html{scroll-padding-top:90px}
 <div class="manifesto"><div><span class="eyebrow">Kurucunun manifestosundan</span><h3>Güven.</h3></div><blockquote>“Hayatım boyunca daha iyi bir gelecek bırakmak isteyen insanlarla çalıştım. Şunu öğrendim: İyi niyet tek başına yeterli değil. Kalıcı etki doğru stratejiyle, doğru ortaklarla ve her şeyden önce güvenle inşa ediliyor. Philanthropy Partners’ı bu inançla kurdum.”</blockquote><a class="action" data-open-tanisalim="true" href="#tanisalim-page">Tanışalım <span aria-hidden="true">›</span></a></div>
 </div></section>
 <section class="insight" id="icgoruler"><div class="container"><div class="section-head"><div><span class="eyebrow">Birlikte düşünelim</span><h2>Filantropiye başka bir yerden bakalım.</h2></div><p>İyi sorular, daha iyi kararların başlangıcı. Her kurumun kendine sorması gereken üç soru:</p></div><div class="insight-grid"><article class="insight-card"><span></span><h3>Bağış yaptık. Peki ne değişti?</h3><p>Faaliyet sayısının ötesinde, insanların hayatında nasıl bir değişim yarattık?</p></article><article class="insight-card"><span></span><h3>Kaynağımız mı eksik, stratejimiz mi?</h3><p>Kaynakları daha doğru önceliklerde birleştirsek ne değişirdi?</p></article><article class="insight-card"><span></span><h3>Daha büyük etkiyi kimlerle yaratabiliriz?</h3><p>İş birliği yapmak, tek başına ilerlemekten daha fazlasını sağlayabilir mi?</p></article></div></div></section><div aria-label="Ağaçların arasından gün ışığı ve deniz" class="scenic-stripe stripe-end" role="img"><div class="container"><p>İyiliği kalıcı etkiye dönüştürelim.</p></div></div>
-<section class="contact" id="iletisim"><div class="container contact-grid"><div><span class="eyebrow" style="color:#FFB49D">Birlikte başlayalım</span><h2>İyiliği kalıcı etkiye dönüştürelim.</h2><p>Bir sorunuz, bir fikriniz ya da yeni bir filantropi yolculuğunuz varsa, birlikte düşünelim.</p><p class="contact-email"><a href="mailto:nevgul@ppartners.com.tr">nevgul@ppartners.com.tr</a></p></div><a class="action" href="mailto:nevgul@ppartners.com.tr">İletişime Geçin <span aria-hidden="true">↗</span></a></div></section>
+<section class="contact" id="iletisim"><div class="container contact-grid"><div><span class="eyebrow" style="color:#FFB49D">Birlikte başlayalım</span><h2>İyiliği kalıcı etkiye dönüştürelim.</h2><p>Bir sorunuz, bir fikriniz ya da yeni bir filantropi yolculuğunuz varsa, birlikte düşünelim.</p><p class="contact-email"><a href="mailto:nevgul@ppartners.com.tr">nevgul@ppartners.com.tr</a></p></div><div class="contact-actions"><a class="action" href="mailto:nevgul@ppartners.com.tr">E-posta Gönderin <span aria-hidden="true">↗</span></a><a class="action contact-linkedin" href="https://www.linkedin.com/in/nevgulsafkan/" target="_blank" rel="noopener noreferrer">LinkedIn’de Bağlanalım <span aria-hidden="true">↗</span></a></div></div></section>
 </main>
-<footer class="footer"><div class="container"><img class="pp-logo" src="assets/pp-logo-blue.png" alt="Philanthropy Partners" width="893" height="241"/><span>© 2026 Philanthropy Partners</span><span>Stratejik akıl. İnsani yaklaşım. Ölçülebilir etki.</span></div></footer><p class="draft-note">Bu çalışma yayına hazırlık taslağıdır. Temsili partner görselleri ve iletişim bağlantıları yayın öncesinde doğrulanmalıdır.</p>
+<footer class="footer"><div class="container"><img class="pp-logo" src="assets/pp-logo-blue.png" alt="Philanthropy Partners" width="893" height="241"/><span>© 2026 Philanthropy Partners</span><span>Stratejik akıl. İnsani yaklaşım. Ölçülebilir etki.</span></div></footer>
 <script>
 const toggle=document.querySelector('.mobile-toggle');const mnav=document.getElementById('mobile-nav');toggle.addEventListener('click',()=>{const open=!mnav.classList.contains('open');mnav.classList.toggle('open',open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Menüyü kapat':'Menüyü aç');toggle.textContent=open?'×':'☰'});mnav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mnav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'}));
 
